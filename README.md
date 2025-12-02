@@ -21,10 +21,10 @@ State Management: React useState/useEffect
 
 📦 Installation
 bash# Clone the repository
-git clone https://github.com/yourusername/techcare-patient-dashboard.git
+git clone https://github.com/bobprince4u/skill-test.git
 
 # Navigate to project directory
-cd techcare-patient-dashboard
+cd skill-test
 
 # Install dependencies
 npm install
